@@ -2,6 +2,10 @@
 
 edit a folder like a buffer in [vis](https://github.com/martanne/vis), a port of [oil.nvim](https://github.com/stevearc/oil.nvim)
 
+![a folder as a buffer, then a rename, a delete and a new folder, which :w asks about first](screenshots/oil.png)
+
+nothing on disk changes until you answer `yes`
+
 ### install
 
 needs vis `0.9` or later and `vis-menu`
