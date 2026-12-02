@@ -43,7 +43,6 @@ diredit.styles.dir = "fore:blue"
 ```text
 init.lua   vis plugin, buffer management and filesystem ops
 plan.lua   pure lua diff planner (buffer edits -> rename/create/delete ops)
-test.lua   unit tests for plan.lua (run with `lua test.lua`)
 LICENSE    mit
 ```
 
